@@ -361,6 +361,21 @@ h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;
   z-index:80;max-width:86vw;text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
+/* ─────────── 카드 도감(?gallery=1) ─────────── */
+.gallery-wrap{padding:10px 0 30px}
+.gallery-wrap h1{font-size:22px;text-align:center;margin:6px 0 4px}
+.gallery-wrap p{text-align:center;font-size:12px;color:var(--mute2);margin:0 0 20px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 10px;margin-top:10px}
+.gallery figure{margin:0;text-align:center}
+.gallery .gcard{position:relative;width:100%;aspect-ratio:104/168}
+.gallery .gcard .tf{position:absolute;inset:0;border-radius:10px}
+.gallery .gcard .tf::before{inset:6px;border-radius:6px}
+.gallery .gcard .corner{display:none}
+.gallery .gcard .cname{display:none}
+.gallery .gcard .num{top:9px;font-size:8px;letter-spacing:.2em}
+.gallery figcaption{font-size:10.5px;color:var(--mute);margin-top:6px;line-height:1.4}
+@media (min-width:900px){.gallery{grid-template-columns:repeat(4,1fr);gap:20px 18px}}
+
 /* ─────────── PC ─────────── */
 @media (min-width:900px){
   .app{max-width:1000px;padding:28px 40px 56px}
@@ -538,6 +553,6 @@ h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>

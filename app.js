@@ -15,18 +15,18 @@
     priestess: '<path d="M36 32v62M84 32v62M28 32h16M76 32h16M28 94h16M76 94h16"/><path d="M60 22a13 13 0 1 0 9 22 16 16 0 0 1-9-22Z"/><path d="M48 64h24M48 72h24"/><circle cx="60" cy="84" r="3" fill="currentColor" stroke="none"/>',
     empress: '<path d="M60 42c-7-8-21-4-21 6 0 10 13 17 21 23 8-6 21-13 21-23 0-10-14-14-21-6Z"/><path d="M44 26l4.5 8 5.5-6 6 6 6-6 4.5 8"/><path d="M24 96c7-11 19-16 36-16s29 5 36 16"/><circle cx="60" cy="62" r="2.4" fill="currentColor" stroke="none"/>',
     emperor: '<path d="M34 96V52M86 96V52M34 52h52"/><path d="M42 52v-7M54 52v-7M66 52v-7M78 52v-7"/><path d="M60 20v22M51 30h18"/><path d="M46 38c-7-4-9-11-7-16M74 38c7-4 9-11 7-16"/><path d="M20 96h80"/>',
-    hierophant: '<path d="M60 24v54M50 38h20M45 56h30"/><circle cx="60" cy="16" r="4.4"/><path d="M38 82c0 7 10 12 22 12s22-5 22-12"/><path d="M32 96h56"/><path d="M82 32l8 8-8 8"/>',
+    hierophant: '<path d="M60 22v58M48 34h24M43 48h34M50 62h20"/><circle cx="60" cy="15" r="4.2"/><path d="M38 88c7 6 14 8 22 8s15-2 22-8"/><path d="M30 96h60"/>',
     lovers: '<circle cx="46" cy="54" r="15"/><circle cx="74" cy="54" r="15"/><path d="M60 32v-8M56 20l4-6 4 6"/><path d="M60 78v18M52 90h16"/><path d="M46 48c-3 3-3 8 0 11M74 48c3 3 3 8 0 11"/>',
     chariot: '<circle cx="60" cy="64" r="19"/><circle cx="60" cy="64" r="6.5"/><path d="M60 45v-6M60 83v6M41 64h-6M79 64h6M47 51l-4.4-4.4M73 51l4.4-4.4M47 77l-4.4 4.4M73 77l4.4 4.4"/><path d="M40 32c6-8 34-8 40 0"/><path d="M28 96h64"/>',
     strength: '<circle cx="60" cy="38" r="12"/><path d="M50 50c-10 7-13 19-5 26 6 6 24 6 30 0 8-7 5-19-5-26"/><path d="M22 96c10-8 23-12 38-12s28 4 38 12"/><circle cx="60" cy="38" r="3" fill="currentColor" stroke="none"/>',
     hermit: '<path d="M44 96V54c0-13 7-21 16-21s16 8 16 21v42"/><circle cx="60" cy="68" r="9"/><path d="M60 59v-5"/><path d="M60 22l2.2 5.6 5.6 2.2-5.6 2.2L60 37.6l-2.2-5.6-5.6-2.2 5.6-2.2Z" fill="currentColor" stroke="none"/><path d="M36 96h48"/>',
     wheel: '<circle cx="60" cy="58" r="26"/><circle cx="60" cy="58" r="7"/><path d="M60 32v-6M60 84v6M34 58h-6M86 58h6M43 41l-4.2-4.2M77 41l4.2-4.2M43 75l-4.2 4.2M77 75l4.2 4.2"/><path d="M44 74c5-7 27-7 32 0"/><path d="M40 96h40"/><circle cx="60" cy="58" r="2.6" fill="currentColor" stroke="none"/>',
-    justice: '<path d="M60 24v62M48 32h24"/><circle cx="60" cy="16" r="4"/><path d="M28 44h64"/><path d="M28 44l-9 18h18Z"/><path d="M92 44l-9 18h18Z"/><path d="M19 62c0 7 4.5 10 9 10s9-3 9-10M83 62c0 7 4.5 10 9 10s9-3 9-10"/><path d="M42 94h36"/>',
+    justice: '<path d="M60 22v64M50 30h20"/><circle cx="60" cy="15" r="4"/><path d="M24 44h72"/><path d="M24 44v12M96 44v12"/><path d="M12 56h24M84 56h24"/><path d="M12 56c0 9 5.4 13 12 13s12-4 12-13M84 56c0 9 5.4 13 12 13s12-4 12-13"/><path d="M42 94h36"/>',
     hanged: '<path d="M28 22h64"/><path d="M60 22v12"/><circle cx="60" cy="42" r="6"/><path d="M60 48v14M60 54l-11 8M60 54l11 8M60 62l-9 15M60 62l9 15"/><path d="M38 96h44"/><path d="M46 30l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="currentColor" stroke="none"/>',
     death: '<path d="M60 18v54"/><path d="M60 18c9 0 15 7 15 15M60 18c-9 0-15 7-15 15"/><path d="M38 96c0-21 10-31 22-31s22 10 22 31"/><path d="M60 44c-5 0-8 4-8 7 0 5 5 8 8 11 3-3 8-6 8-11 0-3-3-7-8-7Z"/><path d="M27 96h66"/>',
     temperance: '<path d="M30 34h22l-3 12c-2 8-14 8-16 0Z"/><path d="M68 74h22l-3 12c-2 8-14 8-16 0Z"/><path d="M50 48c11 8 1 18 11 24"/><path d="M60 20l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="currentColor" stroke="none"/><circle cx="60" cy="94" r="2.2" fill="currentColor" stroke="none"/>',
     devil: '<path d="M42 62c0-14 8-23 18-23s18 9 18 23"/><path d="M42 62c-7-4-9-13-5-19M78 62c7-4 9-13 5-19"/><circle cx="60" cy="54" r="4.2"/><path d="M44 80c6-6 26-6 32 0"/><path d="M50 90c0 4 4.5 6 10 6s10-2 10-6"/><path d="M36 96h48"/><path d="M60 60v12M55 66h10"/>',
-    tower: '<path d="M44 96V48h32v48"/><path d="M44 48l-6-10h44l-6 10"/><path d="M60 16l-9 18h8l-5 12 16-18h-8l6-12Z" fill="currentColor" stroke="none"/><path d="M52 66h16M52 78h16"/><path d="M28 96h64"/>',
+    tower: '<path d="M42 96V48h36v48"/><path d="M42 48l5-12 6 7 7-11 7 11 6-7 5 12"/><path d="M60 14l-8 17h7l-5 11 15-17h-7l5-11Z" fill="currentColor" stroke="none"/><path d="M52 66h6v7h-6zM66 66h6v7h-6z"/><path d="M26 96h68"/>',
     star: '<path d="M60 18l4.6 13L78 36l-13.4 5L60 54l-4.6-13L42 36l13.4-5Z"/><path d="M32 46l2 5.2 5.2 2-5.2 2-2 5.2-2-5.2-5.2-2 5.2-2Z" fill="currentColor" stroke="none"/><path d="M88 54l1.6 4.2 4.2 1.6-4.2 1.6L88 66l-1.6-4.2L82 60l4.2-1.6Z" fill="currentColor" stroke="none"/><path d="M28 88c10-6 22-6 32 0s22 6 32 0"/><path d="M32 96c10-5 20-5 28 0s18 5 28 0"/>',
     moon: '<path d="M66 22a20 20 0 1 0 12 32 24 24 0 0 1-12-32Z"/><path d="M36 96V74h11v22M73 96V74h11v22"/><path d="M60 96V64"/><path d="M60 78c-7 4-11 10-11 18M60 78c7 4 11 10 11 18"/><circle cx="60" cy="60" r="2" fill="currentColor" stroke="none"/>',
     sun: '<circle cx="60" cy="50" r="16"/><path d="M60 22v-8M60 78v8M32 50h-8M88 50h8M40 30l-6-6M80 30l6-6M40 70l-6 6M80 70l6 6"/><path d="M60 86v10"/><path d="M38 96c7-7 15-7 22 0s15 7 22 0"/><circle cx="60" cy="50" r="3" fill="currentColor" stroke="none"/>',
@@ -273,7 +273,7 @@
       '<span class="corner c1"></span><span class="corner c2"></span>' +
       '<span class="corner c3"></span><span class="corner c4"></span>' +
       (withNum ? '<span class="cname">' + card.en + '</span>' : '') +
-      '<svg class="art" viewBox="0 0 120 120" fill="none" stroke="currentColor" ' +
+      '<svg class="art" viewBox="8 2 104 112" fill="none" stroke="currentColor" ' +
       'stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
       ART[card.art] + '</svg></span>';
   }
@@ -465,5 +465,20 @@
   window.addEventListener('resize', layoutDeck);
   window.addEventListener('orientationchange', function () { setTimeout(layoutDeck, 120); });
 
-  show('intro');
+  /* 카드 도감 (검증용 ?gallery=1) */
+  if (/[?&]gallery=1/.test(location.search)) {
+    Array.prototype.forEach.call(document.querySelectorAll('.screen'), function (el) {
+      el.classList.remove('active');
+    });
+    var wrap = document.createElement('section');
+    wrap.className = 'gallery-wrap';
+    wrap.innerHTML = '<h1>카드 도감 · 22장</h1><p>메이저 아르카나 · 정방향</p><div class="gallery">' +
+      CARDS.map(function (c) {
+        return '<figure><div class="gcard">' + cardFrontHTML(c, true) + '</div>' +
+               '<figcaption>' + c.num + ' · ' + c.name + '</figcaption></figure>';
+      }).join('') + '</div>';
+    document.querySelector('.app').appendChild(wrap);
+  } else {
+    show('intro');
+  }
 })();
