@@ -134,9 +134,9 @@ button{font-family:inherit}
 .kicker{font-size:11px;letter-spacing:.26em;color:var(--gold-s);margin:0 0 12px}
 h1{font-family:"Gowun Batang",serif;font-weight:700;font-size:clamp(28px,8.2vw,36px);
   line-height:1.38;letter-spacing:-.01em;margin:0 0 14px;color:#FFF8EC}
-h1 .hl{position:relative;display:inline-block;color:var(--gold);white-space:nowrap}
-h1 .hl::after{content:"";position:absolute;left:2px;right:2px;bottom:-4px;height:1px;
-  background:linear-gradient(90deg,rgba(242,214,156,0),rgba(242,214,156,.55),rgba(242,214,156,0))}
+h1 .hl{position:relative;display:inline-block;color:var(--gold);white-space:nowrap;
+  text-decoration:underline;text-decoration-color:rgba(242,214,156,.38);
+  text-decoration-thickness:1px;text-underline-offset:9px}
 .lead{color:var(--mute);font-size:14px;line-height:1.85;margin:0 auto;max-width:22em}
 .lead b{color:var(--gold-s);font-weight:400}
 
@@ -164,6 +164,7 @@ h1 .hl::after{content:"";position:absolute;left:2px;right:2px;bottom:-4px;height
 .fcard:focus-visible,.btn:focus-visible,.act:focus-visible,.slot:focus-visible,.cta-row:focus-visible,
 .dalbit:focus-visible,.backlink:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 
+.lock{margin-right:5px}
 .hint{text-align:center;font-size:11.5px;color:var(--mute2);margin:20px 0 0;line-height:1.75}
 .footlinks{display:flex;justify-content:center;gap:8px;margin:22px 0 0;flex-wrap:wrap}
 .backlink{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;color:var(--mute);
@@ -469,7 +470,7 @@ h1 .hl::after{content:"";position:absolute;left:2px;right:2px;bottom:-4px;height
             <span class="fa" aria-hidden="true">→</span>
           </button>
         </div>
-        <p class="hint">🔒 이름·연락처는 받지 않아요<br>결과도 어디에도 저장되지 않아요</p>
+        <p class="hint"><span class="lock">🔒</span>이름·연락처는 받지 않아요<br>결과도 어디에도 저장되지 않아요</p>
       </div>
     </div>
   </section>
@@ -555,6 +556,6 @@ h1 .hl::after{content:"";position:absolute;left:2px;right:2px;bottom:-4px;height
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=12"></script>
+<script src="app.js?v=13"></script>
 </body>
 </html>
