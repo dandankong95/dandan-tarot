@@ -394,6 +394,8 @@ h1 .hl{position:relative;display:inline-block;color:var(--gold);white-space:nowr
     background:linear-gradient(160deg,rgba(59,46,94,.36),rgba(18,13,36,.5))}
   .sec-label{margin-top:0}
   .fcard{padding:16px 17px}
+  #s-pick.active{display:flex;flex-direction:column;justify-content:center;min-height:calc(100svh - 180px)}
+  #s-pick .pick-head,#s-pick .deck,#s-pick .btn,#s-pick .hint{flex:0 0 auto}
   .deck{max-width:520px;height:330px;margin-top:30px}
   .slot{width:126px;height:204px;margin:-106px 0 0 -63px}
   .pick-head h2{font-size:30px}
@@ -558,6 +560,6 @@ h1 .hl{position:relative;display:inline-block;color:var(--gold);white-space:nowr
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=15"></script>
+<script src="app.js?v=16"></script>
 </body>
 </html>
