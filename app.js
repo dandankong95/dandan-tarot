@@ -288,7 +288,7 @@
   function slotTransform(i) {
     var n = 5, d = i - (n - 1) / 2;
     var wide = window.innerWidth >= 900;
-    var step = wide ? 78 : Math.min(62, (window.innerWidth - 70) / 4);
+    var step = wide ? 78 : Math.min(52, (window.innerWidth - 110) / 4);
     var rot = d * 7.5;
     var y = Math.abs(d) * Math.abs(d) * (wide ? 5 : 4);
     return 'translate(' + (d * step).toFixed(1) + 'px,' + y.toFixed(1) + 'px) rotate(' + rot + 'deg)';
