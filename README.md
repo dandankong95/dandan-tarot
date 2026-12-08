@@ -22,6 +22,12 @@
 | `icons/`, `apple-touch-icon.png` | 앱 아이콘 |
 | `make_assets.py` | og.png·아이콘 재생성 스크립트 (PIL) |
 | `_test_live.py` | 라이브 URL 터치 플로우 검증 스크립트 (Playwright) |
+| `_preview390.html` | 390px 모바일 미리보기(iframe) — 검증·스크린샷용 |
+
+## 검증용 주소
+
+- `?gallery=1` — 22장 카드 앞면을 한 번에 보는 카드 도감 (그림 확인용)
+- `_preview390.html` — 390px 폰 화면 그대로 보기
 
 ## 로컬 확인
 
