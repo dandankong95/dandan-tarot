@@ -135,8 +135,8 @@ button{font-family:inherit}
 h1{font-family:"Gowun Batang",serif;font-weight:700;font-size:clamp(28px,8.2vw,36px);
   line-height:1.38;letter-spacing:-.01em;margin:0 0 14px;color:#FFF8EC}
 h1 .hl{position:relative;display:inline-block;color:var(--gold);white-space:nowrap}
-h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1px;
-  background:linear-gradient(90deg,transparent,rgba(242,214,156,.7),transparent)}
+h1 .hl::after{content:"";position:absolute;left:2px;right:2px;bottom:-4px;height:1px;
+  background:linear-gradient(90deg,rgba(242,214,156,0),rgba(242,214,156,.55),rgba(242,214,156,0))}
 .lead{color:var(--mute);font-size:14px;line-height:1.85;margin:0 auto;max-width:22em}
 .lead b{color:var(--gold-s);font-weight:400}
 
@@ -200,7 +200,7 @@ h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1px
   backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .face.front{transform:rotateY(180deg)}
 .deck.picked .slot:not(.chosen){opacity:0;filter:blur(4px);pointer-events:none}
-.deck.picked .slot.chosen{transform:translate(0,0) rotate(0deg) scale(1.14)!important;z-index:5}
+.deck.picked .slot.chosen{transform:translate(0,0) rotate(0deg) scale(1.2)!important;z-index:5}
 .deck.picked .slot.chosen .inner{box-shadow:0 0 34px rgba(242,214,156,.4)}
 .slot.flipped .inner{pointer-events:none}
 
@@ -230,7 +230,7 @@ h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1px
   box-shadow:0 12px 26px rgba(0,0,0,.42),inset 0 0 0 4px rgba(255,255,255,.45),inset 0 0 0 5px rgba(180,146,92,.45);
   display:flex;align-items:center;justify-content:center}
 .tf::before{content:"";position:absolute;inset:9px;border:1px solid rgba(160,128,74,.4);border-radius:8px}
-.tf svg.art{width:86%;height:auto;color:#332856}
+.tf svg.art{width:90%;height:auto;color:#332856}
 .tf .corner{position:absolute;width:7px;height:7px;border:1px solid rgba(160,128,74,.6);
   transform:rotate(45deg)}
 .tf .c1{top:14px;left:14px}.tf .c2{top:14px;right:14px}.tf .c3{bottom:14px;left:14px}.tf .c4{bottom:14px;right:14px}
@@ -553,6 +553,6 @@ h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1px
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=10"></script>
+<script src="app.js?v=11"></script>
 </body>
 </html>

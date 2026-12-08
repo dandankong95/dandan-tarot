@@ -275,7 +275,8 @@
       (withNum ? '<span class="cname">' + card.en + '</span>' : '') +
       '<svg class="art" viewBox="8 2 104 112" fill="none" stroke="currentColor" ' +
       'stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
-      ART[card.art] + '</svg></span>';
+      '<g transform="translate(60 60) scale(1.16) translate(-60 -60)">' + ART[card.art] + '</g>' +
+      '</svg></span>';
   }
 
   var backHTML = '<span class="cback"><svg viewBox="0 0 100 100" fill="none" aria-hidden="true">' +
@@ -335,6 +336,8 @@
     if (state.busy) return;
     state.busy = true;
     state.chosen = i;
+    var front = slot.querySelector('.face.front');
+    if (front) front.innerHTML = cardFrontHTML(state.cards[i], true);
     slot.classList.add('flipped');
     if (navigator.vibrate) { try { navigator.vibrate(12); } catch (e) {} }
 
