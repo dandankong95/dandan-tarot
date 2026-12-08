@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>달빛콩 타로 · 오늘의 운세 카드 뽑기 | 단단콩</title>
+<meta name="description" content="오늘 보고 싶은 운세를 고르고, 뒤집힌 타로 카드 한 장을 터치해 보세요. 카드 이름·키워드·오늘의 조언·행운 컬러·행운 아이템까지 1분 무료 타로. 이름·연락처는 받지 않아요.">
+<meta name="keywords" content="타로,오늘의 운세,무료 타로,타로 카드,카드 뽑기,재물운,연애운,총운,달빛콩 타로,띠별 운세,신년운세">
+<meta name="author" content="단단콩">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://dandankong95.github.io/dandan-tarot/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="달빛콩 타로">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="🌙 달빛콩 타로 · 오늘의 운세 카드 한 장">
+<meta property="og:description" content="오늘의 총운·재물운·연애운 중 하나를 고르고, 마음이 끌리는 카드를 뒤집어 보세요. 오늘의 조언과 행운 컬러·행운 아이템까지 무료로.">
+<meta property="og:url" content="https://dandankong95.github.io/dandan-tarot/">
+<meta property="og:image" content="https://dandankong95.github.io/dandan-tarot/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="달빛콩 타로 — 오늘의 운세 카드 뽑기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="🌙 달빛콩 타로 · 오늘의 운세 카드 한 장">
+<meta name="twitter:description" content="총운·재물운·연애운 중 골라서, 마음이 끌리는 카드 한 장을 뒤집어 보세요.">
+<meta name="twitter:image" content="https://dandankong95.github.io/dandan-tarot/og.png">
+<meta name="twitter:site" content="@dalbit_tarot">
+
+<meta name="theme-color" content="#14102A">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="달빛콩 타로">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "달빛콩 타로 · 오늘의 운세",
+  "url": "https://dandankong95.github.io/dandan-tarot/",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "author": { "@type": "Person", "name": "단단콩" },
+  "description": "총운·재물운·연애운을 골라 뒤집힌 타로 카드 한 장을 뽑는 무료 운세 웹앱. 카드 키워드, 오늘의 조언, 행운 컬러와 행운 아이템을 알려줘요."
+}
+</script>
+
+<style>
+/* ─────────── 기본 ─────────── */
+:root{
+  --night0:#0D0A19;
+  --night1:#151029;
+  --night2:#1C1533;
+  --plum:#2B2147;
+  --plum-l:#3B2E5E;
+  --gold:#F2D69C;
+  --gold-s:#E8C57F;
+  --gold-d:#C9A25E;
+  --cream:#FFF6E8;
+  --mute:rgba(255,246,232,.66);
+  --mute2:rgba(255,246,232,.44);
+  --line:rgba(242,214,156,.20);
+  --line2:rgba(242,214,156,.34);
+  --paper:#F8F0DF;
+  --paper2:#EFE2C9;
+  --ink:#2A2145;
+  --ink2:#5B4E75;
+  --radius:20px;
+  --shadow:0 18px 44px rgba(0,0,0,.45);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:"Gowun Dodum",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  color:var(--cream); background:var(--night0); line-height:1.7; min-height:100svh;
+  overflow-x:hidden; word-break:keep-all; -webkit-font-smoothing:antialiased;
+}
+button{font-family:inherit}
+/* ─────────── 배경 ─────────── */
+.bg{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden;
+  background:
+    radial-gradient(64% 42% at 50% -8%, rgba(126,98,180,.42), transparent 62%),
+    radial-gradient(52% 36% at 96% 18%, rgba(242,214,156,.12), transparent 66%),
+    radial-gradient(70% 44% at 4% 102%, rgba(74,60,107,.55), transparent 70%),
+    linear-gradient(178deg,#171130 0%,#120D24 46%,#0C0918 100%);
+}
+.bg::after{content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,246,232,.055) 1px, transparent 1px);
+  background-size:20px 20px;
+  mask-image:radial-gradient(70% 55% at 50% 30%,#000 0%,transparent 78%);
+  -webkit-mask-image:radial-gradient(70% 55% at 50% 30%,#000 0%,transparent 78%);
+}
+#stars{position:fixed;inset:0;z-index:-1;pointer-events:none}
+#stars i{position:absolute;border-radius:50%;background:#FFF3D6;opacity:.75;
+  animation:tw 3.6s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.14;transform:scale(.55)}50%{opacity:.9;transform:scale(1)}}
+
+.app{max-width:540px;margin:0 auto;padding:calc(14px + env(safe-area-inset-top)) 20px calc(40px + env(safe-area-inset-bottom));position:relative}
+
+/* ─────────── 상단 ─────────── */
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:38px;margin-bottom:10px}
+.brand{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;letter-spacing:.05em;
+  color:var(--mute);text-decoration:none}
+.brand .bdot{width:6px;height:6px;border-radius:50%;background:var(--gold);
+  box-shadow:0 0 10px rgba(242,214,156,.9)}
+.top-note{font-size:10.5px;letter-spacing:.14em;color:var(--mute2);
+  border:1px solid var(--line);border-radius:999px;padding:5px 10px}
+
+/* ─────────── 화면 전환 ─────────── */
+.screen{display:none}
+.screen.active{display:block;animation:rise .5s cubic-bezier(.22,.68,.32,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* ─────────── 인트로 ─────────── */
+.hero{text-align:center;padding:14px 0 6px}
+.moon{position:relative;width:96px;height:96px;margin:0 auto 16px;transform-origin:50% 60%;
+  animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.moon svg{display:block;width:100%;height:100%;filter:drop-shadow(0 0 22px rgba(242,214,156,.55))}
+.moon::after{content:"";position:absolute;inset:-28px;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,214,156,.22),transparent 66%);z-index:-1}
+.kicker{font-size:11px;letter-spacing:.26em;color:var(--gold-s);margin:0 0 12px}
+h1{font-family:"Gowun Batang",serif;font-weight:700;font-size:clamp(28px,8.2vw,36px);
+  line-height:1.38;letter-spacing:-.01em;margin:0 0 14px;color:#FFF8EC}
+h1 .hl{position:relative;display:inline-block;color:var(--gold);white-space:nowrap}
+h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(242,214,156,.7),transparent)}
+.lead{color:var(--mute);font-size:14px;line-height:1.85;margin:0 auto;max-width:22em}
+.lead b{color:var(--gold-s);font-weight:400}
+
+.sec-label{display:flex;align-items:center;gap:9px;font-size:11px;letter-spacing:.2em;
+  color:var(--mute2);margin:30px 0 12px}
+.sec-label::before,.sec-label::after{content:"";height:1px;background:var(--line);flex:1}
+.sec-label span{white-space:nowrap}
+
+.picks{display:grid;gap:10px}
+.fcard{display:flex;align-items:center;gap:13px;width:100%;text-align:left;cursor:pointer;
+  border:1px solid var(--line);border-radius:18px;padding:14px 15px;
+  background:linear-gradient(140deg,rgba(59,46,94,.72),rgba(28,21,51,.86));
+  color:var(--cream);font-size:14px;box-shadow:0 8px 22px rgba(0,0,0,.28);
+  transition:transform .16s ease,border-color .2s ease,box-shadow .2s ease}
+.fcard:hover{border-color:var(--line2);box-shadow:0 12px 26px rgba(0,0,0,.36)}
+.fcard:active{transform:scale(.985)}
+.fcard .fi{flex:0 0 42px;height:42px;border-radius:13px;display:flex;align-items:center;justify-content:center;
+  font-size:20px;background:radial-gradient(circle at 34% 28%,rgba(242,214,156,.30),rgba(242,214,156,.06));
+  border:1px solid var(--line)}
+.fcard .ft{flex:1;min-width:0;display:block}
+.fcard .ft b{display:block;font-family:"Gowun Batang",serif;font-size:16px;font-weight:700;
+  letter-spacing:.01em;color:#FFF8EC;line-height:1.4}
+.fcard .ft i{display:block;font-style:normal;font-size:11.5px;color:var(--mute2);margin-top:1px;line-height:1.5}
+.fcard .fa{color:var(--gold-d);font-size:15px;flex:0 0 auto}
+.fcard:focus-visible,.btn:focus-visible,.act:focus-visible,.slot:focus-visible,.cta-row:focus-visible,
+.dalbit:focus-visible,.backlink:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+.hint{text-align:center;font-size:11.5px;color:var(--mute2);margin:20px 0 0;line-height:1.75}
+.footlinks{display:flex;justify-content:center;gap:8px;margin:22px 0 0;flex-wrap:wrap}
+.backlink{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;color:var(--mute);
+  text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 12px;
+  background:rgba(255,246,232,.03)}
+.backlink:hover{border-color:var(--line2);color:var(--gold-s)}
+
+/* ─────────── 카드 고르기 ─────────── */
+.pick-head{text-align:center;padding:6px 0 0}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;letter-spacing:.06em;
+  color:var(--gold);background:rgba(242,214,156,.10);border:1px solid var(--line2);
+  border-radius:999px;padding:6px 13px;margin-bottom:14px}
+.pick-head h2{font-family:"Gowun Batang",serif;font-weight:700;font-size:clamp(21px,6vw,25px);
+  line-height:1.5;margin:0 0 8px;color:#FFF8EC}
+.pick-head p{font-size:12.5px;color:var(--mute2);margin:0}
+
+.deck{position:relative;width:100%;max-width:400px;height:268px;margin:14px auto 4px}
+.deck::before{content:"";position:absolute;left:50%;top:58%;width:300px;height:170px;
+  transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(242,214,156,.16),transparent 66%)}
+.slot{position:absolute;left:50%;top:50%;width:104px;height:168px;margin:-88px 0 0 -52px;
+  padding:0;border:0;background:transparent;cursor:pointer;
+  transform-origin:50% 96%;
+  transition:transform .55s cubic-bezier(.2,.72,.24,1),opacity .42s ease,filter .3s ease}
+.slot .inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;
+  transition:transform .92s cubic-bezier(.3,.66,.16,1)}
+.slot.flipped .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:13px;overflow:hidden;
+  backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face.front{transform:rotateY(180deg)}
+.deck.picked .slot:not(.chosen){opacity:0;filter:blur(4px);pointer-events:none}
+.deck.picked .slot.chosen{transform:translate(0,0) rotate(0deg) scale(1.14)!important;z-index:5}
+.deck.picked .slot.chosen .inner{box-shadow:0 0 34px rgba(242,214,156,.4)}
+.slot.flipped .inner{pointer-events:none}
+
+/* 카드 뒷면 */
+.cback{position:absolute;inset:0;border-radius:13px;
+  background:
+    radial-gradient(80% 60% at 50% 26%,rgba(123,96,183,.55),transparent 66%),
+    linear-gradient(158deg,#2E2450 0%,#211A3C 52%,#191331 100%);
+  border:1px solid rgba(242,214,156,.55);
+  box-shadow:0 12px 26px rgba(0,0,0,.45),inset 0 0 0 4px rgba(12,9,24,.55),inset 0 0 0 5px rgba(242,214,156,.34);
+  display:flex;align-items:center;justify-content:center}
+.cback::before{content:"";position:absolute;inset:9px;border-radius:8px;
+  border:1px solid rgba(242,214,156,.22)}
+.cback::after{content:"";position:absolute;inset:0;border-radius:13px;
+  background-image:
+    radial-gradient(1.6px 1.6px at 22% 20%,rgba(255,243,214,.85),transparent),
+    radial-gradient(1.3px 1.3px at 78% 24%,rgba(255,243,214,.7),transparent),
+    radial-gradient(1.4px 1.4px at 70% 78%,rgba(255,243,214,.6),transparent),
+    radial-gradient(1.2px 1.2px at 28% 74%,rgba(255,243,214,.6),transparent);
+  opacity:.85}
+.cback svg{width:56%;height:auto;opacity:.92;filter:drop-shadow(0 0 8px rgba(242,214,156,.35))}
+
+/* 카드 앞면 (양피지) */
+.tf{position:absolute;inset:0;border-radius:13px;background:
+    radial-gradient(120% 90% at 50% 0%,#FDF7EA,#F6EBD5 60%,#EEDFC4 100%);
+  border:1px solid #E4D2AE;
+  box-shadow:0 12px 26px rgba(0,0,0,.42),inset 0 0 0 4px rgba(255,255,255,.45),inset 0 0 0 5px rgba(180,146,92,.45);
+  display:flex;align-items:center;justify-content:center}
+.tf::before{content:"";position:absolute;inset:9px;border:1px solid rgba(160,128,74,.4);border-radius:8px}
+.tf svg.art{width:74%;height:auto;color:#332856}
+.tf .corner{position:absolute;width:7px;height:7px;border:1px solid rgba(160,128,74,.6);
+  transform:rotate(45deg)}
+.tf .c1{top:14px;left:14px}.tf .c2{top:14px;right:14px}.tf .c3{bottom:14px;left:14px}.tf .c4{bottom:14px;right:14px}
+
+/* ─────────── 버튼 ─────────── */
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;cursor:pointer;
+  font-size:15.5px;font-weight:700;border-radius:16px;padding:16px 18px;letter-spacing:.01em;
+  background:linear-gradient(180deg,#FBE3B0,#E8C57F);color:#2A2145;
+  box-shadow:0 14px 30px rgba(232,197,127,.22),inset 0 1px 0 rgba(255,255,255,.6);
+  transition:transform .15s ease,opacity .25s ease}
+.btn:active{transform:translateY(1px) scale(.994)}
+.btn.ghost{background:transparent;border:1px solid var(--line2);color:var(--gold);
+  box-shadow:none;font-weight:400;font-size:14px;padding:13px 16px}
+.btn[hidden]{display:none}
+#revealBtn{margin-top:18px;animation:rise .4s ease both}
+
+/* ─────────── 결과 ─────────── */
+.res-top{text-align:center;padding:2px 0 0}
+.res-cat{font-size:11px;letter-spacing:.22em;color:var(--gold-d);margin:0 0 14px}
+.stage{position:relative;width:180px;height:290px;margin:0 auto 20px;animation:cardIn .8s cubic-bezier(.2,.7,.24,1) both}
+@keyframes cardIn{from{opacity:0;transform:translateY(18px) rotateY(-24deg) scale(.94)}to{opacity:1;transform:none}}
+.stage::before{content:"";position:absolute;inset:-34px -30px;border-radius:50%;z-index:-1;
+  background:radial-gradient(circle,rgba(242,214,156,.22),transparent 68%)}
+.stage .tf{border-radius:17px;box-shadow:0 24px 50px rgba(0,0,0,.55),inset 0 0 0 5px rgba(255,255,255,.45),inset 0 0 0 6px rgba(180,146,92,.45)}
+.stage .tf::before{inset:11px;border-radius:11px}
+.stage .tf svg.art{width:78%}
+.stage .num{position:absolute;top:18px;left:0;right:0;text-align:center;
+  font-family:"Gowun Batang",serif;font-size:10.5px;letter-spacing:.28em;color:#8A7448}
+.stage .corner{width:8px;height:8px}
+
+.res-name{font-family:"Gowun Batang",serif;font-weight:700;font-size:clamp(26px,7.4vw,32px);
+  margin:0;color:#FFF8EC;line-height:1.3;text-align:center;letter-spacing:.01em}
+.res-en{text-align:center;font-size:10.5px;letter-spacing:.24em;color:var(--mute2);
+  margin:7px 0 0;text-transform:uppercase}
+.res-sub{text-align:center;font-family:"Gowun Batang",serif;font-size:15px;color:var(--gold);
+  margin:10px 0 0}
+.kw{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin:16px 0 0}
+.kw span{font-size:12px;color:var(--gold-s);border:1px solid var(--line2);border-radius:999px;
+  padding:5px 12px;background:rgba(242,214,156,.07)}
+
+.panel{margin:22px 0 0;padding:20px 18px 18px;border-radius:20px;
+  background:linear-gradient(150deg,rgba(59,46,94,.62),rgba(23,17,42,.86));
+  border:1px solid var(--line);box-shadow:var(--shadow)}
+.panel-label{display:flex;align-items:center;gap:7px;font-size:10.5px;letter-spacing:.2em;
+  color:var(--gold-d);margin:0 0 10px}
+.panel p.advice{margin:0;font-size:14px;line-height:1.95;color:rgba(255,246,232,.9)}
+.panel .fortune{display:block;margin-top:14px;padding-top:13px;border-top:1px dashed rgba(242,214,156,.22);
+  font-size:11.5px;color:var(--mute2);line-height:1.7}
+
+.luck{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:10px 0 0}
+.luck-box{border:1px solid var(--line);border-radius:16px;padding:13px 13px 12px;
+  background:rgba(255,246,232,.035)}
+.luck-box .lb{display:block;font-size:9.5px;letter-spacing:.18em;color:var(--mute2);margin-bottom:7px}
+.luck-box .lv{display:flex;align-items:center;gap:7px;font-size:13px;color:#FFF8EC}
+.luck-box .lv b{font-weight:400}
+.swatch{width:16px;height:16px;border-radius:50%;flex:0 0 auto;
+  border:1px solid rgba(255,255,255,.5);box-shadow:0 0 8px rgba(255,255,255,.22)}
+.itemE{font-size:15px;line-height:1}
+
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:18px 0 0}
+.act{display:flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;
+  border:1px solid var(--line2);border-radius:14px;padding:12px 8px;font-size:13px;
+  color:var(--cream);background:rgba(255,246,232,.05);transition:background .18s ease,transform .15s ease}
+.act:hover{background:rgba(255,246,232,.1)}
+.act:active{transform:scale(.985)}
+.act.primary{background:linear-gradient(180deg,rgba(242,214,156,.95),rgba(232,197,127,.9));
+  color:#2A2145;font-weight:700;border-color:transparent}
+#btnAgain{margin-top:9px}
+
+/* ─────────── CTA ─────────── */
+.cta{margin:30px 0 0}
+.cta-title{display:flex;align-items:center;gap:9px;font-size:11px;letter-spacing:.2em;
+  color:var(--mute2);margin:0 0 12px}
+.cta-title::before,.cta-title::after{content:"";height:1px;flex:1;background:var(--line)}
+.dalbit{position:relative;display:block;overflow:hidden;text-decoration:none;color:#FFF7E8;
+  padding:18px 17px 16px;border-radius:20px;
+  background:
+    radial-gradient(130% 120% at 102% -8%, rgba(247,214,142,.34), rgba(247,214,142,0) 58%),
+    linear-gradient(152deg,#241E38 0%,#372E52 58%,#4A3C6B 100%);
+  border:1px solid rgba(242,214,156,.28);
+  box-shadow:0 16px 34px rgba(0,0,0,.42);transition:transform .16s ease}
+.dalbit:active{transform:scale(.99)}
+.dalbit .db-stars{position:absolute;inset:0;pointer-events:none;opacity:.7;
+  background-image:radial-gradient(1.5px 1.5px at 16% 24%,#FFE9BC 99%,transparent),
+    radial-gradient(1.2px 1.2px at 74% 16%,#FFF3D8 99%,transparent),
+    radial-gradient(1.3px 1.3px at 90% 60%,#FFE9BC 99%,transparent),
+    radial-gradient(1px 1px at 38% 82%,#FFF3D8 99%,transparent),
+    radial-gradient(1.1px 1.1px at 60% 46%,#FFE9BC 99%,transparent)}
+.dalbit .db-top{display:flex;align-items:center;justify-content:space-between;gap:8px;position:relative}
+.dalbit .db-kicker{font-size:9px;letter-spacing:.2em;color:#E9CE95}
+.dalbit .db-moon{font-size:15px;filter:drop-shadow(0 0 7px rgba(247,214,142,.65))}
+.dalbit .db-title{display:block;position:relative;margin-top:7px;
+  font-family:"Gowun Batang",serif;font-weight:700;font-size:16px;line-height:1.45;color:#FFF8EC}
+.dalbit .db-desc{display:block;position:relative;margin-top:5px;font-size:11.5px;line-height:1.6;color:rgba(255,247,232,.72)}
+.dalbit .db-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:13px;position:relative}
+.dalbit .db-price{font-size:11px;color:rgba(255,247,232,.78)}
+.dalbit .db-price b{font-family:"Gowun Batang",serif;font-size:16px;font-weight:700;color:#FFD98C;margin-left:3px}
+.dalbit .db-go{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;
+  color:#2A2240;background:linear-gradient(180deg,#FFE7B4,#F7CE83);border-radius:100px;padding:7px 13px;
+  box-shadow:0 4px 10px rgba(20,14,34,.28)}
+
+.cta-row{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;
+  margin-top:9px;padding:13px 14px;border-radius:16px;border:1px solid var(--line);
+  background:rgba(255,246,232,.035);transition:background .18s ease,border-color .18s ease}
+.cta-row:hover{background:rgba(255,246,232,.075);border-color:var(--line2)}
+.cta-row .ci{flex:0 0 36px;height:36px;border-radius:11px;display:flex;align-items:center;justify-content:center;
+  font-size:16px;background:rgba(242,214,156,.1);border:1px solid var(--line)}
+.cta-row .ct{flex:1;min-width:0}
+.cta-row .ct b{display:block;font-size:13px;font-weight:400;color:#FFF8EC;line-height:1.45}
+.cta-row .ct i{display:block;font-style:normal;font-size:11px;color:var(--mute2);line-height:1.45;margin-top:1px}
+.cta-row .ca{color:var(--gold-d);font-size:14px;flex:0 0 auto}
+
+.disc{text-align:center;font-size:11px;color:rgba(255,246,232,.38);line-height:1.85;margin:26px 0 0}
+.foot{text-align:center;font-size:10px;color:rgba(255,246,232,.26);margin:10px 0 0;letter-spacing:.1em}
+
+.textlink{border:0;background:none;color:var(--mute);font-family:inherit;font-size:11.5px;
+  cursor:pointer;padding:4px 2px;text-decoration:underline;text-underline-offset:3px;
+  text-decoration-color:rgba(242,214,156,.35)}
+.textlink:hover{color:var(--gold-s)}
+
+/* ─────────── 토스트 ─────────── */
+.toast{position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom));
+  transform:translate(-50%,16px);background:rgba(248,240,223,.97);color:#2A2145;
+  font-size:12.5px;font-weight:700;padding:11px 18px;border-radius:999px;
+  box-shadow:0 12px 30px rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:all .26s ease;
+  z-index:80;max-width:86vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ─────────── PC ─────────── */
+@media (min-width:900px){
+  .app{max-width:1000px;padding:28px 40px 56px}
+  h1{font-size:46px}
+  .intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;
+    min-height:calc(100svh - 200px)}
+  .hero{text-align:left;padding:0}
+  .moon{margin:0 0 22px;width:112px;height:112px}
+  .lead{margin:0;max-width:24em;font-size:15px}
+  .pick-wrap{padding:26px;border-radius:26px;border:1px solid var(--line);
+    background:linear-gradient(160deg,rgba(59,46,94,.36),rgba(18,13,36,.5))}
+  .sec-label{margin-top:0}
+  .fcard{padding:16px 17px}
+  .deck{max-width:520px;height:330px;margin-top:30px}
+  .slot{width:126px;height:204px;margin:-106px 0 0 -63px}
+  .pick-head h2{font-size:30px}
+  .pick-head p{font-size:13.5px}
+  .res-grid{display:grid;grid-template-columns:340px 1fr;gap:56px;align-items:start;
+    max-width:900px;margin:0 auto}
+  .res-visual{position:sticky;top:32px}
+  .stage{width:236px;height:380px}
+  .res-body .res-name,.res-body .res-en,.res-body .res-sub,.res-body .kw{text-align:left;justify-content:flex-start}
+  .res-top{text-align:left;padding:0}
+  .res-top .res-cat{text-align:center}
+  .cta{max-width:900px;margin:56px auto 0}
+  .disc,.foot{max-width:900px;margin-left:auto;margin-right:auto}
+  .luck{grid-template-columns:1fr 1fr}
+  .res-name{font-size:38px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;animation-iteration-count:1!important;
+    transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<div id="stars" aria-hidden="true"></div>
+
+<div class="app">
+  <header class="top">
+    <a class="brand" href="https://dandankong95.github.io/dandan-spend-mbti/" target="_blank" rel="noopener">
+      <span class="bdot"></span> 단단콩 · 달빛콩 타로
+    </a>
+    <span class="top-note">무료 · 1분</span>
+  </header>
+
+  <!-- ① 인트로 -->
+  <section class="screen active" id="s-intro" aria-label="운세 선택">
+    <div class="intro-grid">
+      <div class="hero">
+        <div class="moon" aria-hidden="true">
+          <svg viewBox="0 0 100 100" fill="none">
+            <path d="M64 14a34 34 0 1 0 22 58 40 40 0 0 1-22-58Z" fill="url(#mg)" stroke="#F2D69C" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M22 34l1.7 4.4L28 40l-4.3 1.6L22 46l-1.7-4.4L16 40l4.3-1.6Z" fill="#F2D69C" opacity=".9"/>
+            <path d="M78 66l1.3 3.4L83 71l-3.7 1.5L78 76l-1.3-3.5L73 71l3.7-1.6Z" fill="#F2D69C" opacity=".7"/>
+            <defs>
+              <linearGradient id="mg" x1="40" y1="14" x2="72" y2="78" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FFF3D2"/><stop offset="1" stop-color="#E8C57F"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <p class="kicker">2026 · 오늘의 운세</p>
+        <h1>오늘, 달빛이<br><span class="hl">속삭이는 말</span></h1>
+        <p class="lead">마음이 끌리는 타로 카드 한 장에<br>오늘 하루의 흐름을 담았어요.<br><b>보고 싶은 운세</b>를 고르고, 카드를 눌러 뒤집어 보세요.</p>
+        <div class="footlinks">
+          <a class="backlink" href="https://www.youtube.com/@dalbit_tarot_lab" target="_blank" rel="noopener">📺 유튜브 쇼츠</a>
+          <a class="backlink" href="https://x.com/dalbit_tarot" target="_blank" rel="noopener">𝕏 실시간 운세</a>
+        </div>
+      </div>
+
+      <div class="pick-wrap">
+        <p class="sec-label"><span>오늘 보고 싶은 운세</span></p>
+        <div class="picks" role="group" aria-label="운세 종류 선택">
+          <button class="fcard" type="button" data-cat="total">
+            <span class="fi" aria-hidden="true">🌙</span>
+            <span class="ft"><b>총운</b><i>오늘 하루의 전체 흐름과 기운</i></span>
+            <span class="fa" aria-hidden="true">→</span>
+          </button>
+          <button class="fcard" type="button" data-cat="money">
+            <span class="fi" aria-hidden="true">💰</span>
+            <span class="ft"><b>재물운</b><i>돈이 들어오는 길, 새는 곳</i></span>
+            <span class="fa" aria-hidden="true">→</span>
+          </button>
+          <button class="fcard" type="button" data-cat="love">
+            <span class="fi" aria-hidden="true">💗</span>
+            <span class="ft"><b>연애운</b><i>마음이 향하는 방향과 타이밍</i></span>
+            <span class="fa" aria-hidden="true">→</span>
+          </button>
+        </div>
+        <p class="hint">🔒 이름·연락처는 받지 않아요<br>결과도 어디에도 저장되지 않아요</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ② 카드 고르기 -->
+  <section class="screen" id="s-pick" aria-label="카드 고르기">
+    <div class="pick-head">
+      <span class="chip" id="pickCat">🌙 총운</span>
+      <h2>마음이 끌리는 카드를<br>한 장 골라 주세요</h2>
+      <p>5장 중 한 장. 고민하지 말고 손이 가는 쪽으로.</p>
+    </div>
+    <div class="deck" id="deck" role="group" aria-label="타로 카드 5장"></div>
+    <button class="btn" id="revealBtn" hidden type="button">오늘의 카드 보기 →</button>
+    <p class="hint" id="pickHint">카드를 누르면 달빛이 뒤집어요</p>
+    <p class="hint"><button class="textlink" id="changeCat" type="button">← 운세 종류 바꾸기</button></p>
+  </section>
+
+  <!-- ③ 결과 -->
+  <section class="screen" id="s-result" aria-label="오늘의 운세 결과" aria-live="polite">
+    <div class="res-grid">
+      <div class="res-visual">
+        <p class="res-cat" id="resCat">오늘의 총운</p>
+        <div class="stage" id="stage"></div>
+        <h2 class="res-name" id="resName">—</h2>
+        <p class="res-en" id="resEn"></p>
+        <p class="res-sub" id="resSub"></p>
+        <div class="kw" id="resKw"></div>
+      </div>
+
+      <div class="res-body">
+        <div class="panel">
+          <p class="panel-label">🌙 오늘의 조언</p>
+          <p class="advice" id="resSay"></p>
+          <span class="fortune" id="resFortune"></span>
+        </div>
+
+        <div class="luck">
+          <div class="luck-box">
+            <span class="lb">행운 컬러</span>
+            <span class="lv"><span class="swatch" id="resSwatch"></span><b id="resColor"></b></span>
+          </div>
+          <div class="luck-box">
+            <span class="lb">행운 아이템</span>
+            <span class="lv"><span class="itemE" id="resItemE"></span><b id="resItem"></b></span>
+          </div>
+        </div>
+
+        <div class="acts">
+          <button class="act primary" id="btnCopy" type="button">📋 결과 복사</button>
+          <button class="act" id="btnShare" type="button">📤 공유하기</button>
+        </div>
+        <button class="btn ghost" id="btnAgain" type="button">🔮 다시 뽑기</button>
+      </div>
+    </div>
+
+    <div class="cta">
+      <p class="cta-title"><span>달빛콩과 더 깊게</span></p>
+
+      <a class="dalbit" href="https://naver.me/FJOSEouG" target="_blank" rel="noopener noreferrer"
+         aria-label="아틀리에 달빛 스마트스토어에서 2027 만년형 가계부·플래너 7종 오픈특가 4,900원 보러가기">
+        <span class="db-stars" aria-hidden="true"></span>
+        <span class="db-top"><span class="db-kicker">ATELIER DALBIT · 스마트스토어</span><span class="db-moon" aria-hidden="true">🌙</span></span>
+        <span class="db-title">2027 만년형 가계부·플래너 7종 풀세트</span>
+        <span class="db-desc">오늘의 운을 손에 쥐고 싶다면 — 표지부터 12개월 가계부·습관 트래커까지</span>
+        <span class="db-foot"><span class="db-price">오픈특가<b>4,900원</b></span><span class="db-go">보러가기 →</span></span>
+      </a>
+
+      <a class="cta-row" href="https://www.youtube.com/@dalbit_tarot_lab" target="_blank" rel="noopener noreferrer">
+        <span class="ci" aria-hidden="true">📺</span>
+        <span class="ct"><b>달빛콩 타로 유튜브 쇼츠 보러가기</b><i>매일 12시·19시, 띠별·연애운·재물운</i></span>
+        <span class="ca" aria-hidden="true">→</span>
+      </a>
+      <a class="cta-row" href="https://x.com/dalbit_tarot" target="_blank" rel="noopener noreferrer">
+        <span class="ci" aria-hidden="true">𝕏</span>
+        <span class="ct"><b>달빛콩 타로 실시간 운세</b><i>오늘의 카드와 띠별 운세, X에서 바로</i></span>
+        <span class="ca" aria-hidden="true">→</span>
+      </a>
+
+      <p class="disc">이 페이지에는 단단콩의 제휴·판매 링크가 포함되어 있어요.<br>이름·연락처 같은 개인정보는 받지도 저장하지도 않아요.</p>
+      <p class="foot">© 2026 단단콩 · 달빛콩 타로</p>
+    </div>
+  </section>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js?v=1"></script>
+</body>
+</html>
