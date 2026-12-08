@@ -272,6 +272,7 @@
       (withNum ? '<span class="num">' + card.num + '</span>' : '') +
       '<span class="corner c1"></span><span class="corner c2"></span>' +
       '<span class="corner c3"></span><span class="corner c4"></span>' +
+      (withNum ? '<span class="cname">' + card.en + '</span>' : '') +
       '<svg class="art" viewBox="0 0 120 120" fill="none" stroke="currentColor" ' +
       'stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
       ART[card.art] + '</svg></span>';
