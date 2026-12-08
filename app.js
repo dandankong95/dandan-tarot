@@ -268,20 +268,20 @@
   }
 
   function cardFrontHTML(card, withNum) {
-    return '<div class="tf">' +
+    return '<span class="tf">' +
       (withNum ? '<span class="num">' + card.num + '</span>' : '') +
       '<span class="corner c1"></span><span class="corner c2"></span>' +
       '<span class="corner c3"></span><span class="corner c4"></span>' +
       '<svg class="art" viewBox="0 0 120 120" fill="none" stroke="currentColor" ' +
       'stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
-      ART[card.art] + '</svg></div>';
+      ART[card.art] + '</svg></span>';
   }
 
-  var backHTML = '<div class="cback"><svg viewBox="0 0 100 100" fill="none" aria-hidden="true">' +
+  var backHTML = '<span class="cback"><svg viewBox="0 0 100 100" fill="none" aria-hidden="true">' +
     '<path d="M64 16a32 32 0 1 0 20 54 38 38 0 0 1-20-54Z" stroke="#F2D69C" stroke-width="1.2"/>' +
     '<path d="M24 36l1.5 4 4 1.5-4 1.5L24 47l-1.5-4-4-1.5 4-1.5Z" fill="#F2D69C" opacity=".8"/>' +
     '<path d="M76 62l1.2 3.2 3.2 1.2-3.2 1.2L76 71l-1.2-3.4L71.6 66.6l3.2-1.2Z" fill="#F2D69C" opacity=".6"/>' +
-    '</svg></div>';
+    '</svg></span>';
 
   /* ───────── 카드 배치 ───────── */
   function slotTransform(i) {
